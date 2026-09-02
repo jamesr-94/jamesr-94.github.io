@@ -1,0 +1,29 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Everything human-readable about this site lives in this file.
+# Renaming the site = editing `title`, `params.tagline` and `params.author`.
+# Moving to a custom domain = editing `baseURL` and adding a `static/CNAME`.
+# No name or URL is hardcoded in a template, a directory or a CSS class.
+# ─────────────────────────────────────────────────────────────────────────────
+
+baseURL      = "https://jamesr-94.github.io/"
+locale       = "en-gb"
+title        = "James R"
+
+enableRobotsTXT = true
+
+# No blog yet, so no feed; no taxonomies, so no stray /tags/ pages.
+# Delete "rss" from this list when the first post lands.
+disableKinds = ["rss", "taxonomy", "term"]
+
+[params]
+  tagline = "Things I build"
+  author  = "James R"
+  bio     = "I build games, small web apps and tools — mostly in Godot, TypeScript and Flutter."
+  github  = "https://github.com/jamesr-94"
+
+[markup.goldmark.renderer]
+  unsafe = false
+
+[sitemap]
+  changefreq = "monthly"
+  priority   = 0.5

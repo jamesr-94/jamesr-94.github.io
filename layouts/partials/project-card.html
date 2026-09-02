@@ -1,0 +1,17 @@
+{{/* Typographic card: no image slot is rendered until a project has one. */}}
+<article class="card">
+  <h3 class="card-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+  {{ with .Params.status }}<span class="pill pill-{{ . | urlize }}">{{ . }}</span>{{ end }}
+  {{ with .Params.summary }}<p class="card-summary">{{ . }}</p>{{ end }}
+  {{ with .Params.tech }}
+    <ul class="tags">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+  {{ end }}
+  {{ $repo := .Params.links.repo | default "" }}
+  {{ $demo := .Params.links.demo | default "" }}
+  {{ if or $repo $demo }}
+    <p class="card-links">
+      {{ with $demo }}<a href="{{ . }}" rel="noopener">Live site</a>{{ end }}
+      {{ with $repo }}<a href="{{ . }}" rel="noopener">Source</a>{{ end }}
+    </p>
+  {{ end }}
+</article>

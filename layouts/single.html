@@ -1,0 +1,22 @@
+{{ define "main" }}
+  <article class="project">
+    <header class="project-header">
+      <h1>{{ .Title }}</h1>
+      {{ with .Params.status }}<span class="pill pill-{{ . | urlize }}">{{ . }}</span>{{ end }}
+      {{ with .Params.summary }}<p class="lede">{{ . }}</p>{{ end }}
+      {{ with .Params.tech }}
+        <ul class="tags">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+      {{ end }}
+      {{ $repo := .Params.links.repo | default "" }}
+      {{ $demo := .Params.links.demo | default "" }}
+      {{ if or $repo $demo }}
+        <p class="card-links">
+          {{ with $demo }}<a href="{{ . }}" rel="noopener">Live site</a>{{ end }}
+          {{ with $repo }}<a href="{{ . }}" rel="noopener">Source</a>{{ end }}
+        </p>
+      {{ end }}
+    </header>
+    <div class="prose">{{ .Content }}</div>
+    <p class="back"><a href="{{ "" | relURL }}">&larr; All projects</a></p>
+  </article>
+{{ end }}
