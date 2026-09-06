@@ -7,7 +7,7 @@
 
 baseURL      = "https://jamesr-94.github.io/"
 locale       = "en-gb"
-title        = "James R"
+title        = "Tús"
 
 enableRobotsTXT = true
 
@@ -16,9 +16,9 @@ enableRobotsTXT = true
 disableKinds = ["rss", "taxonomy", "term"]
 
 [params]
-  tagline = "Things I build"
-  author  = "James R"
-  bio     = "I build games, small web apps and tools — mostly in Godot, TypeScript and Flutter."
+  tagline = "Indie games and web apps"
+  author  = "James"
+  bio     = "I build games and web apps, mostly in Godot, TypeScript and Flutter."
   github  = "https://github.com/jamesr-94"
 
 [markup.goldmark.renderer]
