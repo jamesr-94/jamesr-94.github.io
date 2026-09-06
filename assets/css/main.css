@@ -80,7 +80,6 @@ main.wrap { padding-top: 2.5rem; }
 /* ── Home intro ────────────────────────────────────────────────────────── */
 .intro { margin-bottom: 3rem; }
 .tagline { margin: 0 0 1rem; color: var(--text-muted); font-size: 1.05rem; }
-.bio { margin: 0; max-width: 36rem; }
 
 .projects h2 { margin-bottom: 1.25rem; }
 

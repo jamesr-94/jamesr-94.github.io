@@ -1,6 +1,6 @@
 ---
 title: "Newsle"
-summary: "Wordle, but for news headlines — guess the word missing from today's headline, with five tries and forgiving spelling."
+summary: "Wordle, but for news headlines — guess the word missing from today's headline, with five tries and tracking of your performance"
 status: "in progress"
 weight: 40
 date: 2026-03-14
@@ -11,21 +11,19 @@ links:
 ---
 
 A daily headline guessing game in the Wordle mould. One puzzle a day, five
-guesses, and the answer is a word pulled out of a real news headline.
+guesses, where the answer is a missing phrase from a real news headline.
 
-## What's interesting about it
+# What's interesting about it
 
-Guessing is **fuzzy on purpose**. The edge function scores each attempt with
-Levenshtein edit distance and accepts a near miss — one edit for shorter words,
-two for anything ten characters or longer — so a dropped letter or a plural
-doesn't cost you a life. The answer never leaves the server: the client asks for
-today's puzzle and gets everything except the word, and each guess is validated
-server-side.
+## Real world Headlines
+Its based on **real world headlines** pulled from actual news websites, the player must guess the full headline by filling in the gaps - and sometimes the answer is stranger than fiction. You have 5 attempts before its game over, but the real goal is getting it in as few guesses as possible
 
-Sessions are tracked per puzzle so your progress survives a refresh, without
-requiring an account.
+## Progressive Clues
+Initially you can only see the missing words and a fuzzy picture, but each failed attempt unlocks more clues, the number of letters per word, the staring letters and eventually a hint about the nature of the article. But the real slueths will strive to work it out without any those
 
-## Where it is
+# Technical Details
+A Vite and React front end with Supabase hosting the postgres database, and supabase edge fuctions handle validating and resolving the players guesses. News articles and images scraped from free API tiers to build a backlog of source articles for the puzzles. Puzzles are currently manually added for the small pool of playtesters
 
-A Vite and React front end with Supabase edge functions and Postgres behind it.
-Built quickly, and it works. Private repo, not publicly deployed yet.
+# Where it is
+
+Running privately with limited pool of playtesters to build up a pool of puzzles for use in public game

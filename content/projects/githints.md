@@ -10,13 +10,9 @@ links:
   demo: "https://www.githints.com"
 ---
 
-Most git reference sites are either a wall of prose or a man page. Git Hints is
-neither: a single page of grouped, copy-pasteable commands — init and clone,
-fetch versus pull, staging and diffing, branching, undoing things — each with a
-one-line note on what it actually does.
+I built this for myself personally as I had an unwieldly txt document I was referring to at work when I needed to do something tricky with git. It's inspired by the devhints website that I relied on heavily when first learning bash scripting.
 
-It exists because the commands you need under pressure are rarely the ten you use
-daily, and looking them up shouldn't mean reading three paragraphs first.
+I thought it would be a good first project for github pages, but unfortunately I never used it much after it was first deployed. I picked up the [githints](https://www.githints.com) domain name on the off chance I might flesh this out some day
 
 ## Where it is
 
